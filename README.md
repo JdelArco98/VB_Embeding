@@ -10,5 +10,6 @@ Main Dependencies:
 - [project-sunrise](https://github.com/tequilahub/sunrise)
 - [tequila-basic](https://github.com/tequilahub/tequila)
 - [pyscf](https://github.com/pyscf/pyscf)
-- [frayedends](https://github.com/FabianLangkabel/FrayedEnds)
+- [FrayedEnds](https://github.com/FabianLangkabel/FrayedEnds)
 
+Please note that both project-sunrise and frayedends are on alpha version. Therefore slight adaptations to the scripts may be required on a future.
